@@ -1,4 +1,4 @@
-import json
+ï»¿import json
 import os
 import boto3
 
@@ -31,7 +31,7 @@ def lambda_handler(event, context):
         sns = boto3.client("sns", region_name="us-east-1")
         message = (
             f"Frost Alert [{result['risk_level']}]: "
-            f"Temp {temp_c}°C, Dew Point {dew_point_c}°C. "
+            f"Temp {temp_c} C, Dew Point {dew_point_c} C. "
             "Protect sensitive crops/plants tonight."
         )
         response = sns.publish(
